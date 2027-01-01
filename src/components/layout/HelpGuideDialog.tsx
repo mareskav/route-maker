@@ -105,6 +105,20 @@ export const HelpGuideDialog = ({ language, onOpenChange, open }: Props) => {
             </ul>
           </section>
         </div>
+
+        <footer className="flex shrink-0 justify-end border-t border-slate-200 px-5 py-3">
+          <a
+            href="https://mareska.xyz"
+            target="_blank"
+            rel="noopener"
+            className="flex items-center gap-2.5 rounded-full py-1 pr-3 pl-1 text-sm text-slate-600 hover:bg-slate-100 hover:text-slate-950"
+          >
+            <img src="/vaclav-mareska.webp" alt="" width={28} height={28} className="size-7 rounded-full" />
+            <span>
+              Václav Mareška · <span className="font-semibold text-blue-700">mareska.xyz</span>
+            </span>
+          </a>
+        </footer>
       </div>
     </div>
   )
